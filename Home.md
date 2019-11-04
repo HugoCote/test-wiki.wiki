@@ -6,24 +6,15 @@
 
 [[_TOC_]]
 
-# Inclusion de page
-
-[[include:/programmation/installation]]
-
-[[include:_Header]]
-
-[[include:_Header.ext]]
-
-[[include:/programmation/_Header.ext]]
-
 # Comment faire des hyperliens :
 - Syntaxe markdown [gollum](https://github.com/gollum/gollum/wiki)
 - Syntaxe markdown [gitlab](https://docs.gitlab.com/ee/user/markdown.html)
 - [[exmple|http://example.com/pdfs/gollum.pdf]]
 - [Installations méthode 1](programmation/installation.md), mauvais
 - [Installations méthode 2](programmation/installation), bon
-- [[Installations méthode 3|programmation/installation]], bon
-- [[Installations méthode 4|/programmation/installation]], bon
+- [[Installations méthode 3|programmation/installation]], mauvais
+- [[Installations méthode 4|/programmation/installation]], mauvais
+- [[Installations méthode 5|installation]], bon
 
 # Schema 
 
@@ -72,3 +63,8 @@ require 'rubygems'
 require 'gollum'
 ```
 
+# Inclusion de page
+
+[[include:/programmation/installation]]
+
+[[include:/programmation/_Header.ext]]
