@@ -66,3 +66,6 @@ require 'gollum'
 # Inclusion de page
 
 [[include:installation]]
+[[include:programmation/installation]]
+[[include:/programmation/installation]]
+[[include:../programmation/installation]]
