@@ -61,7 +61,6 @@ require 'rubygems'
 
 ## Require the Gollum library
 require 'gollum'
-```
 
 # Inclusion de page
 
