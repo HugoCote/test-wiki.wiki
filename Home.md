@@ -6,6 +6,10 @@
 
 [[_TOC_]]
 
+[[_TOC_]]
+
+[[TOC]]
+
 # Comment faire des hyperliens :
 - Syntaxe markdown [gollum](https://github.com/gollum/gollum/wiki)
 - Syntaxe markdown [gitlab](https://docs.gitlab.com/ee/user/markdown.html)
@@ -65,6 +69,9 @@ require 'gollum'
 # Inclusion de page
 
 [[include:installation]]
+
 [[include:programmation/installation]]
+
 [[include:/programmation/installation]]
+
 [[include:../programmation/installation]]
