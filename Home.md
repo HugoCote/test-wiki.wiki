@@ -65,6 +65,4 @@ require 'gollum'
 
 # Inclusion de page
 
-[[include:/programmation/installation]]
-
-[[include:/programmation/_Header.ext]]
+[[include:installation]]
